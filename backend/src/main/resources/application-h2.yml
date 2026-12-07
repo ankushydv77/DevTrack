@@ -13,4 +13,4 @@ spring:
 
 app:
   seed:
-    enabled: true
+    enabled: ${SEED_DATA:false}
