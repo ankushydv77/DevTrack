@@ -1,0 +1,14 @@
+**/target/
+**/node_modules/
+**/dist/
+**/coverage/
+**/.env
+**/.env.*
+!**/.env.example
+.idea/
+.vscode/
+**/.settings/
+**/.classpath
+**/.project
+*.iml
+.DS_Store
